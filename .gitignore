@@ -1,0 +1,21 @@
+# Node / Python / otros
+node_modules/
+__pycache__/
+
+# Docker
+*.env
+docker-compose.override.yml
+**/tmp/
+**/logs/
+
+# Entorno virtual
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+docker-compose.override.yml
+*.log
